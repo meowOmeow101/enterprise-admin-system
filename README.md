@@ -186,4 +186,7 @@ company-admin/
 
 ## 许可
 
-MIT License，见 [LICENSE](LICENSE)。
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本项目自有代码采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，source-available，非 OSI 开源许可）。
+`web/static/vendor/` 下的第三方前端库仍遵循各自原有许可。此前已发布的版本仍按原 MIT 许可授权。
